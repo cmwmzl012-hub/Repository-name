@@ -15,9 +15,19 @@
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
     <link rel="manifest" href="manifest.webmanifest" />
+    <!-- Pretendard (없으면 Apple SD Gothic Neo 로 대체) -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+    />
     <style>
-      html, body { background-color: #FFFDF7; }
+      html, body { background-color: #FFFFFF; }
       body { -webkit-tap-highlight-color: transparent; }
+      body, input, textarea, button, select {
+        font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+          "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+      }
     </style>
     <title>지금나가</title>
     <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
@@ -38,7 +48,7 @@
         flex: 1;
       }
     </style>
-  <meta name="theme-color" content="#FFFDF7">
+  <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="/Repository-name/favicon.ico"/></head>
 
   <body>
@@ -46,6 +56,6 @@
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/Repository-name/_expo/static/js/web/__expo-metro-runtime-bb21d83bfcba176144b133f9db5631d8.js" defer></script><script src="/Repository-name/_expo/static/js/web/__common-f60b5d682a9b66addd8617b5b699db41.js" defer></script><script src="/Repository-name/_expo/static/js/web/entry-1b4e338abf18bea15bf2ff9f96997305.js" defer></script>
+  <script src="/Repository-name/_expo/static/js/web/__expo-metro-runtime-bb21d83bfcba176144b133f9db5631d8.js" defer></script><script src="/Repository-name/_expo/static/js/web/__common-6a7335de0932fe20540b72bf2eccd225.js" defer></script><script src="/Repository-name/_expo/static/js/web/entry-3c8f08c276e64819c2637dc1f715eb7c.js" defer></script>
 </body>
 </html>
