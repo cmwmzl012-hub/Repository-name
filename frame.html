@@ -31,7 +31,13 @@
       frame.className = 'frame';
       // fresh=1 → 저장소 접근이 없는 별도 출처(빈 상태 화면 확인용)
       if (params.get('fresh')) frame.setAttribute('sandbox', 'allow-scripts');
-      frame.src = './' + (params.get('path') || '');
+      // 캐시된 옛 index.html 을 물지 않도록 쿼리를 그대로 넘긴다.
+      const passthrough = new URLSearchParams();
+      params.forEach((value, key) => {
+        if (key !== 'path' && key !== 'fresh') passthrough.set(key, value);
+      });
+      const query = passthrough.toString();
+      frame.src = './' + (params.get('path') || '') + (query ? '?' + query : '');
       document.body.appendChild(frame);
     </script>
   </body>
